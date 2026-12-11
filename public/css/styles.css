@@ -774,6 +774,25 @@ img {
     font-size: 30px;
   }
 
+  .site-header--home .container {
+    flex-wrap: wrap;
+    padding-top: 4px;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+  }
+
+  .site-header--home .nav-links a {
+    padding-left: 0px;
+    padding-right: 14px;
+    margin-bottom: 12px;
+  }
+
+  .site-header--home .nav-links .btn {
+    margin-left: 0px;
+  }
+
   .section {
     padding: 64px 0;
   }
