@@ -792,6 +792,11 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .playbook-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
   .contact-layout {
     grid-template-columns: 1fr;
     gap: 40px;
