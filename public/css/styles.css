@@ -755,6 +755,16 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1000px) {
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .hero-media {
+    max-width: 100%;
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
