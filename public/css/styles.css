@@ -29,10 +29,17 @@ html {
   }
 }
 
+
 @font-face {
   font-family: 'Inter';
-  src: url('../fonts/Inter/Inter-VariableFont_opsz\,wght.woff2');
-  font-weight: 400 700;
+  src: url('../fonts/Inter/Inter-Regular.woff2');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/Inter/Inter-Bold.woff2');
+  font-weight: 700;
 }
 
 body {
