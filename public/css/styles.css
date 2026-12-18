@@ -673,6 +673,12 @@ img {
   resize: vertical;
 }
 
+.contact-form .usercheck {
+  opacity: 0;
+  position: absolute;
+  z-index: -1;
+}
+
 .form-status {
   margin-top: 16px;
   font-weight: 700;
